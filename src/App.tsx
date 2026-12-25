@@ -5,40 +5,35 @@ import { PREFIXES, decodeGuest, guestGreeting } from "./guestLink";
 
 const INVITATION = {
   couple: {
-    bride: "නිපුනි",
-    groom: "දනුක",
-    brideFull: "නිපුනි සෙව්වන්දි",
-    groomFull: "දනුක මධුෂාන්",
+    bride: "තනුජා",
+    groom: "සුරංග",
+    brideFull: "තනුජා ගමගේ",
+    groomFull: "සුරංග සම්පත්",
   },
   family: {
-    brideFather: "ඩබ්.එම්. සුනිල් පෙරේරා මහතා සහ",
-    brideMother: "කේ.ඒ. දීපිකා කුමාරි මහත්මියගේ ආදරණීය දියණිය",
-    groomFather: "එච්.ජී. රංජිත් ජයසිංහ මහතා සහ",
-    groomMother: "එස්.එම්. දමයන්ති මල්කාන්ති මහත්මියගේ ආදරණීය පුත්",
+    brideFather: "ජී. සිරිල් ශාන්ත මහතා සහ",
+    brideMother: "ඩබ්.ඒ. ඤාණවතී මහත්මියගේ ආදරණීය දියණිය",
+    groomFather: "ඩබ්.එච්. ගුණරත්න මහතා සහ",
+    groomMother: "ඩී.ජී. අනුලාවතී මහත්මියගේ ආදරණීය පුත්",
   },
   date: {
-    displayNumeric: "20 . 11 . 2027",
-    displayLong: "වර්ෂ 2027 ක් වූ නොවැම්බර් මස 20 වන දින",
-    countdownTarget: "2027-11-20T09:32:00+05:30",
-    countdownCaption: "2027 නොවැම්බර් 20 සෙනසුරාදා",
+    displayNumeric: "20 . 01 . 2027",
+    displayLong: "වර්ෂ 2027 ක් වූ ජනවාරි මස 20 වන දින",
+    countdownTarget: "2027-01-20T10:04:00+05:30",
+    countdownCaption: "2027 ජනවාරි 20 බදාදා",
   },
   time: {
-    ceremonyStart: "පෙ.ව. 9:32",
-    ceremonyEnd: "ප.ව. 3:30",
-    registration: "පෙ.ව. 11:00",
-    welcome: "පෙ.ව. 9:00",
+    ceremonyStart: "පෙ.ව. 10:04",
   },
   venue: {
-    name: "Cinnamon Grand",
-    city: "Colombo",
-    nameSinhala: "සිනමන් ග්‍රෑන්ඩ්",
-    addressSinhala: "අංක 77, ගාලු පාර, කොළඹ 03.",
-    image: "/Gemini_Generated_Image_vhxsegvhxsegvhxs.jpg",
-    mapQuery: "Cinnamon Grand, 77 Galle Road, Colombo 03",
-    googleMapsLink: "https://www.google.com/maps/search/?api=1&query=Cinnamon+Grand+Colombo",
+    name: "The Pharo",
+    city: "Nittambuwa",
+    addressSinhala: "අංක 137, කොළඹ - නුවර පාර, නිට්ටඹුව.",
+    image: "", // e.g. "/pharo.jpg" in public/; hidden while empty
+    mapQuery: "The Pharo, 137 Colombo - Kandy Road, Nittambuwa",
+    googleMapsLink: "https://www.google.com/maps/search/?api=1&query=The+Pharo+Nittambuwa",
   },
-
-} as const;
+};
 
 const MAX_RSVP_GUESTS = 10;
 
@@ -46,18 +41,13 @@ const backgroundMusic = "/ssstik.io_1787238853044.mp3";
 const googleScriptUrl =
   "https://script.google.com/macros/s/AKfycbyFKvYH0cioVJ33qlPhQ6F0S4MA5eDrXaKoq1cIs1Dym7Wrqkwt4SYAs16uqV7vHlcLgw/exec";
 
-const publicImagePath = (fileName: string) => `/images/${fileName.replaceAll(" ", "%20")}`;
-const preImagePath = (fileName: string) => `/pre/${fileName.replaceAll(" ", "%20")}`;
+const preImagePath = (fileName: string) => `/pre/${encodeURIComponent(fileName)}`;
 
-const PRE_IMAGES = [
-  preImagePath("WhatsApp Image 2026-05-14 at 00.19.13.jpeg"),
-  preImagePath("WhatsApp Image 2026-05-14 at 00.19.34 (1).jpeg"),
-  preImagePath("WhatsApp Image 2026-05-14 at 00.19.34.jpeg"),
-  preImagePath("WhatsApp Image 2026-05-14 at 00.19.35.jpeg"),
-  preImagePath("WhatsApp Image 2026-05-14 at 00.20.09.jpeg"),
+const GALLERY_IMAGES = [
+  preImagePath("WhatsApp Image 2026-12-23 at 07.58.43 (1).jpeg"),
+  preImagePath("WhatsApp Image 2026-12-23 at 07.58.44 (1).jpeg"),
+  preImagePath("WhatsApp Image 2026-12-23 at 07.58.43.jpeg"),
 ];
-
-const HERO_BACKGROUND_IMAGE = PRE_IMAGES[4];
 
 function FloatingPetals() {
   const [isLowPowerMode, setIsLowPowerMode] = useState(false);
@@ -200,60 +190,51 @@ function CountdownTimer() {
 
 
 function Gallery() {
-  const marqueeImages = [...PRE_IMAGES, ...PRE_IMAGES, ...PRE_IMAGES];
-
   return (
-    <section className="relative py-14 md:py-40 bg-transparent overflow-hidden">
-      <div className="w-full relative z-10 text-center">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="space-y-6 mb-10 md:mb-16 px-6"
-        >
-          <div className="flex flex-col items-center gap-4">
-            <span className="text-[#93763f] font-bold tracking-[0.8em] text-sm md:text-base opacity-40 uppercase">
-              Captured Moments
-            </span>
-            <div className="h-px w-16 bg-[#e7cf8c]/30" />
-          </div>
-          <h2 className="text-5xl md:text-8xl bg-gradient-to-r from-[#d4af37] via-[#c5a059] to-[#d4af37] bg-clip-text text-transparent italic leading-none">
-            සුන්දර මතක
-          </h2>
-          <p className="text-[#c5a059]/70 text-sm md:text-base tracking-[0.3em] font-medium max-w-2xl mx-auto pt-2 leading-loose">
-            අපගේ ආදර කතාවේ සුන්දරතම මොහොතක් ඔබ සමඟ බෙදා ගැනීමට අප සතුටින් බලා සිටිමු.
-          </p>
-        </motion.div>
-
-        <div className="relative flex overflow-x-hidden w-full py-4 mask-gradient">
-          <motion.div
-            className="flex gap-6 md:gap-10 pr-6 md:pr-10 shrink-0"
-            animate={{
-              x: [0, "-33.33%"],
-            }}
-            transition={{
-              ease: "linear",
-              duration: 25,
-              repeat: Infinity,
-            }}
-          >
-            {marqueeImages.map((img, i) => (
-              <div
-                key={`${img}-${i}`}
-                className="relative w-[280px] h-[380px] md:w-[350px] md:h-[480px] shrink-0 overflow-hidden rounded-[2.5rem] shadow-[0_20px_50px_-15px_rgba(45,90,39,0.15)] group"
-              >
-                <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-700 z-10" />
-                <img
-                  src={img}
-                  alt=""
-                  className="w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-105"
-                  loading="lazy"
-                />
-                <div className="absolute inset-4 rounded-[2rem] z-20 pointer-events-none group-hover:inset-6 transition-all duration-700" />
-              </div>
-            ))}
-          </motion.div>
+    <section
+      id="gallery"
+      className="relative overflow-hidden px-6 py-12 md:py-20 bg-[radial-gradient(ellipse_at_top,#fffaf0_0%,#f6ead2_55%,#ead7b0_100%)]"
+    >
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.9 }}
+        className="mb-10 md:mb-14 text-center"
+      >
+        <span className="mb-2 label-latin block text-[0.66rem] uppercase tracking-[0.34em] text-[#b98a2f]">
+          Gallery
+        </span>
+        <h2 className="leading-tight font-bold text-[#8c6420] text-[clamp(1.7rem,4.2vw,2.6rem)]">
+          සුන්දර මතක
+        </h2>
+        <div className="mt-4 flex items-center justify-center gap-3" aria-hidden="true">
+          <div className="h-px w-12 bg-gradient-to-r from-transparent to-[#b98a2f]" />
+          <div className="w-2 h-2 rotate-45 bg-gradient-to-b from-[#d8b45f] to-[#8c6420]" />
+          <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#b98a2f]" />
         </div>
+      </motion.div>
+
+      <div className="mx-auto grid max-w-5xl grid-cols-2 gap-4 md:grid-cols-3 md:gap-7">
+        {GALLERY_IMAGES.map((src, i) => (
+          <motion.div
+            key={src}
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: i * 0.12, duration: 0.8 }}
+            className={`rounded-[22px] p-[1.5px] bg-gradient-to-b from-[#e7cf8c] via-[#b98a2f] to-[#8c6420] shadow-[0_28px_56px_-34px_rgba(120,86,30,0.6)] ${i === 0 ? "col-span-2 md:col-span-1" : ""}`}
+          >
+            <div className="rounded-[20.5px] bg-[#fcf8ee] p-2">
+              <img
+                src={src}
+                alt={`${INVITATION.couple.bride} සහ ${INVITATION.couple.groom}`}
+                loading="lazy"
+                className="aspect-[2/3] w-full rounded-[14px] object-cover"
+              />
+            </div>
+          </motion.div>
+        ))}
       </div>
     </section>
   );
@@ -677,7 +658,7 @@ export default function WeddingInvitation() {
                     initial={{ opacity: 0, scale: 0.9 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
-                    className="relative z-20 mx-auto mt-4 flex justify-center"
+                    className="relative z-0 mx-auto mt-4 flex justify-center"
                   >
                     <div
                       className="pointer-events-none absolute left-1/2 bottom-6 -translate-x-1/2 w-[260px] h-[260px] md:w-[340px] md:h-[340px] rounded-full bg-[radial-gradient(circle,rgba(216,180,95,0.45)_0%,rgba(216,180,95,0.12)_55%,transparent_72%)]"
@@ -686,12 +667,12 @@ export default function WeddingInvitation() {
                     <img
                       src="/Traditional_Wedding_Couple_Portrait-removebg-preview.png"
                       alt={`${INVITATION.couple.bride} සහ ${INVITATION.couple.groom}`}
-                      className="relative h-72 md:h-96 w-auto object-contain [mask-image:linear-gradient(to_bottom,black_82%,transparent)]"
+                      className="relative h-72 md:h-96 w-auto object-contain"
                     />
                   </motion.div>
 
                   <div className="relative z-10 w-full max-w-[600px] mx-auto -mt-24 md:-mt-32 rounded-[160px_160px_28px_28px] p-[1.5px] bg-gradient-to-b from-[#e7cf8c] via-[#b98a2f] to-[#8c6420] shadow-[0_40px_80px_-40px_rgba(120,86,30,0.6)]">
-                    <div className="relative rounded-[158px_158px_26.5px_26.5px] bg-[#fcf8ee]/95 px-6 pt-36 pb-10 md:px-14 md:pt-48 md:pb-12 flex flex-col items-center leading-relaxed text-[0.95rem] md:text-lg">
+                    <div className="relative rounded-[158px_158px_26.5px_26.5px] bg-[#fcf8ee] px-6 pt-16 pb-10 md:px-14 md:pt-20 md:pb-12 flex flex-col items-center leading-relaxed text-[0.95rem] md:text-lg">
                       <div className="pointer-events-none absolute inset-2.5 rounded-[148px_148px_20px_20px] border border-[#b98a2f]/25" aria-hidden="true" />
                       <div className="pointer-events-none absolute bottom-5 left-5 h-7 w-7 border-b border-l border-[#b98a2f]/50 rounded-bl-lg" aria-hidden="true" />
                       <div className="pointer-events-none absolute bottom-5 right-5 h-7 w-7 border-b border-r border-[#b98a2f]/50 rounded-br-lg" aria-hidden="true" />
@@ -893,6 +874,8 @@ export default function WeddingInvitation() {
               </motion.div>
             </section>
 
+            <Gallery />
+
             <section
               id="venue"
               className="relative py-12 md:py-20 flex flex-col items-center overflow-hidden"
@@ -932,19 +915,19 @@ export default function WeddingInvitation() {
                 >
                   <div className="flex flex-col justify-center">
                     <div className="flex flex-col items-center gap-3 px-8 py-9 text-center bg-[#fcf8ee] border border-[#b98a2f]/35 rounded-[26px_26px_18px_18px] shadow-[0_16px_36px_-26px_rgba(120,86,30,0.45)]">
-                      <img
+                      {INVITATION.venue.image && (<img
                         src={INVITATION.venue.image}
-                        alt={INVITATION.venue.nameSinhala}
+                        alt={INVITATION.venue.name}
                         loading="lazy"
                         draggable={false}
                         className="mb-2 w-full max-w-[440px] select-none rounded-2xl opacity-95"
-                      />
+                      />)}
                       <div className="flex flex-col gap-1">
                         <span className="label-latin text-[0.62rem] uppercase tracking-[0.3em] text-[#b98a2f]">
                           Venue
                         </span>
                         <h3 className="font-bold text-[#8c6420] text-[1.2rem] leading-[1.35]">
-                          {INVITATION.venue.nameSinhala}
+                          {INVITATION.venue.name}
                         </h3>
                         <p className="text-[0.95rem] text-[#8a7a60]">
                           {INVITATION.venue.addressSinhala}
@@ -956,7 +939,7 @@ export default function WeddingInvitation() {
                   <div className="flex flex-col gap-4">
                     <div className="relative min-h-[300px] flex-1 overflow-hidden rounded-[18px] border border-[#b98a2f]/40 shadow-[0_28px_56px_-34px_rgba(120,86,30,0.5)]">
                       <iframe
-                        title={`Map of ${INVITATION.venue.nameSinhala}`}
+                        title={`Map of ${INVITATION.venue.name}`}
                         src={`https://maps.google.com/maps?q=${encodeURIComponent(INVITATION.venue.mapQuery)}&z=15&hl=en&output=embed`}
                         className="absolute inset-0 h-full w-full border-0 [filter:grayscale(0.2)_saturate(0.9)]"
                         loading="lazy"
