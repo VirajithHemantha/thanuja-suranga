@@ -44,8 +44,8 @@ const googleScriptUrl =
 const preImagePath = (fileName: string) => `/pre/${encodeURIComponent(fileName)}`;
 
 const GALLERY_IMAGES = [
-  preImagePath("WhatsApp Image 2026-12-23 at 07.58.43 (1).jpeg"),
-  preImagePath("WhatsApp Image 2026-12-23 at 07.58.44 (1).jpeg"),
+  preImagePath("WhatsApp Image 2026-12-25 at 13.45.31 (1).jpeg"),
+  preImagePath("WhatsApp Image 2026-12-25 at 13.52.07 (1).jpeg"),
   preImagePath("WhatsApp Image 2026-12-23 at 07.58.43.jpeg"),
 ];
 
@@ -230,7 +230,7 @@ function Gallery() {
                 src={src}
                 alt={`${INVITATION.couple.bride} සහ ${INVITATION.couple.groom}`}
                 loading="lazy"
-                className="aspect-[2/3] w-full rounded-[14px] object-cover"
+                className="aspect-[3/4] w-full rounded-[14px] object-cover"
               />
             </div>
           </motion.div>
@@ -612,9 +612,9 @@ export default function WeddingInvitation() {
                       transition={{ delay: 0.8, duration: 0.9 }}
                       className="mt-8 flex flex-col items-center"
                     >
-                      <div className="flex items-center gap-3">
+                      <div className="flex w-full items-center justify-center gap-3">
                         <div className="h-px w-8 bg-[#b98a2f]/50" />
-                        <span className="countdown-number text-lg md:text-xl tracking-[0.25em] text-[#8c6420]">
+                        <span className="countdown-number whitespace-nowrap text-lg md:text-xl tracking-[0.25em] text-[#8c6420]">
                           {INVITATION.date.displayNumeric}
                         </span>
                         <div className="h-px w-8 bg-[#b98a2f]/50" />
