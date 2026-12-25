@@ -6,7 +6,7 @@ import { PREFIXES, decodeGuest, guestGreeting } from "./guestLink";
 const INVITATION = {
   couple: {
     bride: "තනුජා",
-    groom: "සුරංග",
+    groom: "සම්පත්",
     brideFull: "තනුජා ගමගේ",
     groomFull: "සුරංග සම්පත්",
   },
@@ -625,6 +625,28 @@ export default function WeddingInvitation() {
                     </motion.div>
                   </div>
                 </div>
+
+                {/* Scroll cue */}
+                <motion.button
+                  type="button"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  transition={{ delay: 1.2, duration: 0.9 }}
+                  onClick={() => document.getElementById("details")?.scrollIntoView({ behavior: "smooth" })}
+                  className="group mx-auto mt-5 flex flex-col items-center gap-2 text-[#8c6420]"
+                >
+                  <span className="label-latin text-[0.68rem] font-semibold uppercase tracking-[0.3em] mr-[-0.3em]">
+                    Scroll Down
+                  </span>
+                  <motion.span
+                    animate={{ y: [0, 6, 0] }}
+                    transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+                    className="grid h-10 w-10 place-items-center rounded-full border border-[#b98a2f]/60 bg-[#fffcf5] shadow-md transition-colors group-hover:bg-[#b98a2f] group-hover:text-white"
+                    aria-hidden="true"
+                  >
+                    <ChevronDown className="h-5 w-5" />
+                  </motion.span>
+                </motion.button>
               </motion.div>
             </section>
 
