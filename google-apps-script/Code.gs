@@ -1,9 +1,9 @@
 /**
- * Wedding RSVP receiver for Nipuni & Danuka.
- * Paste into Extensions > Apps Script of the RSVP spreadsheet, then Deploy > New deployment > Web app.
+ * Wedding RSVP receiver for Thanuja & Sampath.
+ * Open the couple's own Google Sheet > Extensions > Apps Script, paste this, run setup() once,
+ * then Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
  */
 
-const SPREADSHEET_ID = '1TbyrQ5dKvYW0xJJH3AJBe9P4zhzMupstMf9i5HfhKrE';
 const SHEET_NAME = 'RSVP';
 const TIME_ZONE = 'Asia/Colombo';
 
@@ -45,7 +45,7 @@ function doPost(e) {
 // Opening the web app URL in a browser shows this, handy to confirm the deployment works.
 function doGet() {
   getSheet_();
-  return json_({ ok: true, message: 'RSVP endpoint is running' });
+  return json_({ ok: true, message: 'Thanuja & Sampath RSVP is running' });
 }
 
 // Run once from the Apps Script editor to create the sheet and headers right away.
@@ -54,7 +54,7 @@ function setup() {
 }
 
 function getSheet_() {
-  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) sheet = ss.insertSheet(SHEET_NAME);
 
