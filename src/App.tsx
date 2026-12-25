@@ -12,7 +12,7 @@ const INVITATION = {
   },
   family: {
     brideFather: "ජී. සිරිල් ශාන්ත මහතා සහ",
-    brideMother: "ඩබ්.ඒ. ඤාණවතී මහත්මියගේ ආදරණීය\u00a0දියණිය",
+    brideMother: "ඩබ්.ඒ. ඥානවතී මහත්මියගේ ආදරණීය\u00a0දියණිය",
     groomFather: "ඩබ්.එච්. ගුණරත්න මහතා සහ",
     groomMother: "ඩී.ජී. අනුලාවතී මහත්මියගේ ආදරණීය\u00a0පුත්",
   },
@@ -180,7 +180,7 @@ function CountdownTimer() {
               </AnimatePresence>
             </div>
             <span className="my-2 h-px w-7 bg-[#d8b45f]" aria-hidden="true" />
-            <span className="text-[1.05rem] md:text-[0.72rem] font-semibold text-[#5f4d30]">{stat.label}</span>
+            <span className="text-[1.05rem] md:text-[0.72rem] font-semibold text-black">{stat.label}</span>
           </motion.div>
         );
       })}
@@ -625,7 +625,7 @@ export default function WeddingInvitation() {
                         </span>
                         <div className="h-px w-8 bg-[#b98a2f]/50" />
                       </div>
-                      <p className="mt-5 max-w-[30ch] text-balance text-[1.2rem] md:text-base leading-relaxed font-semibold text-[#5f4d30]">
+                      <p className="mt-5 max-w-[30ch] text-balance text-[1.2rem] md:text-base leading-relaxed font-semibold text-black">
                         අපගේ ජීවිතයේ අමතක නොවන සුබ මොහොත ඔබ සමඟ බෙදා ගැනීමට කැමැත්තෙමු!
                       </p>
                     </motion.div>
@@ -718,7 +718,7 @@ export default function WeddingInvitation() {
                         </div>,
 
                         <div key="bride" className="mt-8 flex flex-col items-center">
-                          <p className="text-[#6b5a40]">
+                          <p className="text-black">
                             {INVITATION.family.brideFather}
                             <br />
                             {INVITATION.family.brideMother}
@@ -737,7 +737,7 @@ export default function WeddingInvitation() {
                         </div>,
 
                         <div key="groom" className="flex flex-col items-center">
-                          <p className="text-[#6b5a40]">
+                          <p className="text-black">
                             {INVITATION.family.groomFather}
                             <br />
                             {INVITATION.family.groomMother}
@@ -745,14 +745,14 @@ export default function WeddingInvitation() {
                           <h3 className="mt-3 text-[2.4rem] md:text-[2.6rem] font-bold leading-tight bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent">
                             {INVITATION.couple.groomFull}
                           </h3>
-                          <p className="mt-3 text-[1.45rem] md:text-lg italic tracking-[0.3em] font-semibold text-[#5f4d30]">සමඟ</p>
+                          <p className="mt-3 text-[1.45rem] md:text-lg italic tracking-[0.3em] font-semibold text-black">සමඟ</p>
                         </div>,
 
                         <div key="invite" className="mt-8 w-full rounded-2xl border border-dashed border-[#b98a2f]/45 bg-[#b98a2f]/[0.06] px-5 py-6 md:px-8 flex flex-col items-center">
-                          <p className="text-[#6b5a40]">අතිනත ගැනීමේ ප්‍රීති නිමිත්තෙන්</p>
+                          <p className="text-black">අතිනත ගැනීමේ ප්‍රීති නිමිත්තෙන්</p>
                           {decodedGuest ? (
                             <>
-                              <p className="mt-4 font-semibold text-[#5f4d30]">ආදරණීය</p>
+                              <p className="mt-4 font-semibold text-black">ආදරණීය</p>
                               <p className="mt-1 text-[1.75rem] md:text-3xl font-bold text-[#8c6420]">
                                 {decodedGuest.name} {decodedGuest.prefix}
                               </p>
@@ -762,7 +762,7 @@ export default function WeddingInvitation() {
                               {guestName ?? PREFIXES[0]}
                             </p>
                           )}
-                          <p className="mt-4 text-[#6b5a40]">කෙරෙන සුහද ඇරයුමයි මේ.</p>
+                          <p className="mt-4 text-black">කෙරෙන සුහද ඇරයුමයි මේ.</p>
                         </div>,
                       ].map((block, i) => (
                         <motion.div
@@ -838,7 +838,7 @@ export default function WeddingInvitation() {
                               <span className="label-latin text-[0.8rem] md:text-[0.6rem] uppercase tracking-[0.34em] text-[#b98a2f]">
                                 {item.latin}
                               </span>
-                              <span className="mt-0.5 text-[1.1rem] md:text-[0.8rem] font-semibold text-[#5f4d30]">
+                              <span className="mt-0.5 text-[1.1rem] md:text-[0.8rem] font-semibold text-black">
                                 {item.label}
                               </span>
                               <span className="mt-1.5 text-balance text-[1.4rem] md:text-[1.2rem] font-bold leading-snug text-[#8c6420]">
@@ -896,7 +896,7 @@ export default function WeddingInvitation() {
 
                 <CountdownTimer />
 
-                <p className="mt-6 text-[1.25rem] md:text-[0.95rem] font-semibold text-[#5f4d30]">
+                <p className="mt-6 text-[1.25rem] md:text-[0.95rem] font-semibold text-black">
                   {INVITATION.date.countdownCaption}
                 </p>
               </motion.div>
@@ -957,7 +957,7 @@ export default function WeddingInvitation() {
                         <h3 className="font-bold text-[#8c6420] text-[1.55rem] md:text-[1.2rem] leading-[1.35]">
                           {INVITATION.venue.name}
                         </h3>
-                        <p className="text-[1.25rem] md:text-[0.95rem] font-semibold text-[#5f4d30]">
+                        <p className="text-[1.25rem] md:text-[0.95rem] font-semibold text-black">
                           {INVITATION.venue.addressSinhala}
                         </p>
                       </div>
@@ -1018,7 +1018,7 @@ export default function WeddingInvitation() {
                   <div className="w-2 h-2 rotate-45 bg-gradient-to-b from-[#d8b45f] to-[#8c6420]" />
                   <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#b98a2f]" />
                 </div>
-                <p className="mx-auto mb-9 mt-5 max-w-[44ch] text-balance text-[1.15rem] md:text-base leading-[1.85] font-semibold text-[#5f4d30]">
+                <p className="mx-auto mb-9 mt-5 max-w-[44ch] text-balance text-[1.15rem] md:text-base leading-[1.85] font-semibold text-black">
                   ඔබගේ පැමිණීම අපට මහත් සතුටකි. කරුණාකර කලින් දන්වන්න.
                 </p>
 
@@ -1053,7 +1053,7 @@ export default function WeddingInvitation() {
                         setRsvpStatus("idle");
                         setRsvpForm((prev) => ({ ...prev, name: e.target.value }));
                       }}
-                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-[#5a4a33] placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors"
+                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-black placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors"
                       required
                     />
                   </div>
@@ -1078,7 +1078,7 @@ export default function WeddingInvitation() {
                             }}
                             className={`flex-1 px-3 py-3.5 text-center rounded-[10px] border font-semibold transition-colors ${selected
                               ? "bg-gradient-to-br from-[#b98a2f] to-[#8c6420] border-transparent text-[#fdf8ec] shadow-[0_10px_20px_-12px_rgba(120,86,30,0.7)]"
-                              : "bg-transparent border-[#b98a2f]/45 font-semibold text-[#5f4d30] hover:bg-[#b98a2f]/10"
+                              : "bg-transparent border-[#b98a2f]/45 font-semibold text-black hover:bg-[#b98a2f]/10"
                               }`}
                           >
                             {option.label}
@@ -1132,7 +1132,7 @@ export default function WeddingInvitation() {
 
                   <div className="relative mb-6 flex flex-col gap-1.5">
                     <label htmlFor="rsvp-message" className="text-[1.25rem] md:text-[0.9rem] font-semibold text-[#8c6420]">
-                      සුබ පැතුම් <span className="font-medium text-[#5f4d30]">(අවශ්‍ය නම්)</span>
+                      සුබ පැතුම් <span className="font-medium text-black">(අවශ්‍ය නම්)</span>
                     </label>
                     <textarea
                       id="rsvp-message"
@@ -1143,7 +1143,7 @@ export default function WeddingInvitation() {
                         setRsvpStatus("idle");
                         setRsvpForm((prev) => ({ ...prev, message: e.target.value }));
                       }}
-                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-[#5a4a33] placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors resize-none leading-relaxed"
+                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-black placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors resize-none leading-relaxed"
                     />
                   </div>
 
