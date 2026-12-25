@@ -23,7 +23,7 @@ const INVITATION = {
     countdownCaption: "2027 ජනවාරි 20 බදාදා",
   },
   time: {
-    ceremonyStart: "පෙ.ව. 10:04",
+    hours: "පෙ.ව. 10 සිට ප.ව. 4 දක්වා",
   },
   venue: {
     name: "The Pharo",
@@ -807,7 +807,7 @@ export default function WeddingInvitation() {
                             icon: Clock,
                             latin: "Time",
                             label: "වේලාව",
-                            value: `පෝරුව චාරිත්‍ර ${INVITATION.time.ceremonyStart}ට`,
+                            value: INVITATION.time.hours,
                           },
                           {
                             icon: MapPin,
