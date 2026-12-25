@@ -180,7 +180,7 @@ function CountdownTimer() {
               </AnimatePresence>
             </div>
             <span className="my-2 h-px w-7 bg-[#d8b45f]" aria-hidden="true" />
-            <span className="text-[1.05rem] md:text-[0.72rem] font-semibold text-black">{stat.label}</span>
+            <span className="text-[clamp(1rem,5vw,1.2rem)] md:text-[0.95rem] font-bold text-black">{stat.label}</span>
           </motion.div>
         );
       })}
@@ -202,7 +202,7 @@ function Gallery() {
         transition={{ duration: 0.9 }}
         className="mb-10 md:mb-14 text-center"
       >
-        <span className="mb-2 label-latin block text-[0.85rem] md:text-[0.66rem] uppercase tracking-[0.34em] text-[#b98a2f]">
+        <span className="mb-2 label-latin block text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.34em] text-[#b98a2f]">
           Gallery
         </span>
         <h2 className="leading-tight font-bold text-[#8c6420] text-[2.2rem] md:text-[clamp(1.7rem,4.2vw,2.6rem)]">
@@ -439,7 +439,7 @@ export default function WeddingInvitation() {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 0.8 }}
                     transition={{ delay: 1.5 }}
-                    className="mt-8 text-[#c5a059]/80 text-[0.9rem] md:text-xs tracking-[0.35em]"
+                    className="mt-8 text-[#c5a059]/80 text-[1.05rem] md:text-[0.9rem] font-bold tracking-[0.15em] md:tracking-[0.35em]"
                   >
                     ආරම්භ කිරීමට ක්ලික් කරන්න
                   </motion.div>
@@ -480,7 +480,7 @@ export default function WeddingInvitation() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   onClick={() => setIsOpened(true)}
-                  className="absolute bottom-10 right-10 z-[110] px-8 py-3 bg-white/40 backdrop-blur-md text-white text-[0.9rem] md:text-xs tracking-[0.35em] rounded-full hover:bg-white/60 transition-all font-bold drop-shadow-[0_2px_4px_rgba(0,0,0,0.2)]"
+                  className="absolute bottom-10 right-10 z-[110] px-8 py-3 bg-white/40 backdrop-blur-md text-white text-[1.1rem] md:text-[0.9rem] tracking-[0.12em] md:tracking-[0.35em] rounded-full hover:bg-white/60 transition-all font-bold drop-shadow-[0_2px_4px_rgba(0,0,0,0.2)]"
                 >
                   ආරාධනයට පිවිසෙන්න
                 </motion.button>
@@ -584,7 +584,7 @@ export default function WeddingInvitation() {
               >
                 <div className="relative rounded-t-full border border-[#b98a2f]/60 p-2.5 md:p-3">
                   <div className="rounded-t-full border border-[#b98a2f]/30 bg-[#fffcf5] px-6 pt-20 pb-12 md:pt-16 md:pb-10 text-center shadow-[0_40px_80px_-50px_rgba(120,86,30,0.6)]">
-                    <span className="label-latin block text-[0.8rem] md:text-[0.62rem] uppercase tracking-[0.4em] text-[#b98a2f]">
+                    <span className="label-latin block text-[0.85rem] md:text-[0.75rem] font-semibold uppercase tracking-[0.3em] md:tracking-[0.4em] text-[#b98a2f]">
                       The Wedding Of
                     </span>
 
@@ -625,7 +625,7 @@ export default function WeddingInvitation() {
                         </span>
                         <div className="h-px w-8 bg-[#b98a2f]/50" />
                       </div>
-                      <p className="mt-5 max-w-[30ch] text-balance text-[1.2rem] md:text-base leading-relaxed font-semibold text-black">
+                      <p className="mt-5 max-w-[30ch] text-balance text-[1.35rem] md:text-[1.25rem] leading-relaxed font-bold text-black">
                         අපගේ ජීවිතයේ අමතක නොවන සුබ මොහොත ඔබ සමඟ බෙදා ගැනීමට කැමැත්තෙමු!
                       </p>
                     </motion.div>
@@ -641,7 +641,7 @@ export default function WeddingInvitation() {
                   onClick={() => document.getElementById("details")?.scrollIntoView({ behavior: "smooth" })}
                   className="group mx-auto mt-5 flex flex-col items-center gap-2 text-[#8c6420]"
                 >
-                  <span className="label-latin text-[0.85rem] md:text-[0.68rem] font-semibold uppercase tracking-[0.3em] mr-[-0.3em]">
+                  <span className="label-latin text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.3em] mr-[-0.3em]">
                     Scroll Down
                   </span>
                   <motion.span
@@ -700,7 +700,7 @@ export default function WeddingInvitation() {
                   </motion.div>
 
                   <div className="relative z-10 w-full max-w-[600px] mx-auto -mt-24 md:-mt-32 rounded-[160px_160px_28px_28px] p-[1.5px] bg-gradient-to-b from-[#e7cf8c] via-[#b98a2f] to-[#8c6420] shadow-[0_40px_80px_-40px_rgba(120,86,30,0.6)]">
-                    <div className="relative rounded-[158px_158px_26.5px_26.5px] bg-[#fcf8ee] px-6 pt-16 pb-10 md:px-14 md:pt-20 md:pb-12 flex flex-col items-center leading-relaxed text-balance font-semibold text-[1.25rem] md:text-lg">
+                    <div className="relative rounded-[158px_158px_26.5px_26.5px] bg-[#fcf8ee] px-6 pt-16 pb-10 md:px-14 md:pt-20 md:pb-12 flex flex-col items-center leading-relaxed text-balance font-bold text-[clamp(1.25rem,5.8vw,1.4rem)] md:text-[1.35rem]">
                       <div className="pointer-events-none absolute inset-2.5 rounded-[148px_148px_20px_20px] border border-[#b98a2f]/25" aria-hidden="true" />
                       <div className="pointer-events-none absolute bottom-5 left-5 h-7 w-7 border-b border-l border-[#b98a2f]/50 rounded-bl-lg" aria-hidden="true" />
                       <div className="pointer-events-none absolute bottom-5 right-5 h-7 w-7 border-b border-r border-[#b98a2f]/50 rounded-br-lg" aria-hidden="true" />
@@ -745,14 +745,14 @@ export default function WeddingInvitation() {
                           <h3 className="mt-3 text-[2.4rem] md:text-[2.6rem] font-bold leading-tight bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent">
                             {INVITATION.couple.groomFull}
                           </h3>
-                          <p className="mt-3 text-[1.45rem] md:text-lg italic tracking-[0.3em] font-semibold text-black">සමඟ</p>
+                          <p className="mt-3 text-[1.45rem] md:text-lg italic tracking-[0.3em] font-bold text-black">සමඟ</p>
                         </div>,
 
                         <div key="invite" className="mt-8 w-full rounded-2xl border border-dashed border-[#b98a2f]/45 bg-[#b98a2f]/[0.06] px-5 py-6 md:px-8 flex flex-col items-center">
                           <p className="text-black">අතිනත ගැනීමේ ප්‍රීති නිමිත්තෙන්</p>
                           {decodedGuest ? (
                             <>
-                              <p className="mt-4 font-semibold text-black">ආදරණීය</p>
+                              <p className="mt-4 font-bold text-black">ආදරණීය</p>
                               <p className="mt-1 text-[1.75rem] md:text-3xl font-bold text-[#8c6420]">
                                 {decodedGuest.name} {decodedGuest.prefix}
                               </p>
@@ -835,13 +835,13 @@ export default function WeddingInvitation() {
                               <div className="mb-3 grid h-12 w-12 place-items-center rounded-full bg-gradient-to-br from-[#e7cf8c] via-[#b98a2f] to-[#8c6420] shadow-[0_8px_18px_-8px_rgba(120,86,30,0.7)] ring-4 ring-[#b98a2f]/10">
                                 <item.icon className="h-5 w-5 text-[#fdf8ec]" />
                               </div>
-                              <span className="label-latin text-[0.8rem] md:text-[0.6rem] uppercase tracking-[0.34em] text-[#b98a2f]">
+                              <span className="label-latin text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.34em] text-[#b98a2f]">
                                 {item.latin}
                               </span>
-                              <span className="mt-0.5 text-[1.1rem] md:text-[0.8rem] font-semibold text-black">
+                              <span className="mt-0.5 text-[1.3rem] md:text-[1.05rem] font-bold text-black">
                                 {item.label}
                               </span>
-                              <span className="mt-1.5 text-balance text-[1.4rem] md:text-[1.2rem] font-bold leading-snug text-[#8c6420]">
+                              <span className="mt-1.5 text-balance text-[1.5rem] md:text-[1.35rem] font-bold leading-snug text-[#8c6420]">
                                 {item.value}
                               </span>
                             </motion.div>
@@ -852,7 +852,7 @@ export default function WeddingInvitation() {
                           href={INVITATION.venue.googleMapsLink}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#b98a2f]/50 px-5 py-2 text-[1.15rem] md:text-[0.85rem] font-semibold text-[#8c6420] transition-colors hover:bg-[#b98a2f] hover:text-[#fdf8ec]"
+                          className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#b98a2f]/50 px-5 py-2 text-[1.25rem] md:text-[1rem] font-bold text-[#8c6420] transition-colors hover:bg-[#b98a2f] hover:text-[#fdf8ec]"
                         >
                           <MapPin className="h-3.5 w-3.5" />
                           සිතියමෙන් බලන්න
@@ -882,7 +882,7 @@ export default function WeddingInvitation() {
                 transition={{ duration: 0.9 }}
                 className="relative mx-auto max-w-2xl"
               >
-                <span className="mb-2 label-latin block text-[0.85rem] md:text-[0.66rem] uppercase tracking-[0.34em] text-[#b98a2f]">
+                <span className="mb-2 label-latin block text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.34em] text-[#b98a2f]">
                   Countdown
                 </span>
                 <h2 className="font-bold text-[#8c6420] text-[1.85rem] md:text-[clamp(1.6rem,4vw,2.3rem)]">
@@ -896,7 +896,7 @@ export default function WeddingInvitation() {
 
                 <CountdownTimer />
 
-                <p className="mt-6 text-[1.25rem] md:text-[0.95rem] font-semibold text-black">
+                <p className="mt-6 text-[1.4rem] md:text-[1.15rem] font-bold text-black">
                   {INVITATION.date.countdownCaption}
                 </p>
               </motion.div>
@@ -921,7 +921,7 @@ export default function WeddingInvitation() {
                   viewport={{ once: true }}
                   className="mb-10 md:mb-14 text-center"
                 >
-                  <span className="mb-2 label-latin block text-[0.85rem] md:text-[0.66rem] uppercase tracking-[0.34em] text-[#b98a2f]">
+                  <span className="mb-2 label-latin block text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.34em] text-[#b98a2f]">
                     Location
                   </span>
                   <h2 className="leading-tight font-bold text-[#8c6420] text-[2.2rem] md:text-[clamp(1.7rem,4.2vw,2.6rem)]">
@@ -951,13 +951,13 @@ export default function WeddingInvitation() {
                         className="mb-2 w-full max-w-[440px] select-none rounded-2xl opacity-95"
                       />)}
                       <div className="flex flex-col gap-1">
-                        <span className="label-latin text-[0.8rem] md:text-[0.62rem] uppercase tracking-[0.3em] text-[#b98a2f]">
+                        <span className="label-latin text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.3em] text-[#b98a2f]">
                           Venue
                         </span>
                         <h3 className="font-bold text-[#8c6420] text-[1.55rem] md:text-[1.2rem] leading-[1.35]">
                           {INVITATION.venue.name}
                         </h3>
-                        <p className="text-[1.25rem] md:text-[0.95rem] font-semibold text-black">
+                        <p className="text-[1.4rem] md:text-[1.15rem] font-bold text-black">
                           {INVITATION.venue.addressSinhala}
                         </p>
                       </div>
@@ -980,7 +980,7 @@ export default function WeddingInvitation() {
                       href={INVITATION.venue.googleMapsLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2.5 self-center rounded-full px-7 py-3 text-[1.25rem] md:text-[0.95rem] font-semibold text-[#fdf8ec] bg-gradient-to-br from-[#b98a2f] to-[#8c6420] shadow-[0_14px_26px_-14px_rgba(120,86,30,0.7)] transition-transform duration-200 hover:-translate-y-0.5 active:scale-95"
+                      className="inline-flex items-center gap-2.5 self-center rounded-full px-7 py-3 text-[1.35rem] md:text-[1.1rem] font-bold text-[#fdf8ec] bg-gradient-to-br from-[#b98a2f] to-[#8c6420] shadow-[0_14px_26px_-14px_rgba(120,86,30,0.7)] transition-transform duration-200 hover:-translate-y-0.5 active:scale-95"
                     >
                       <MapPin className="h-4 w-4" />
                       සිතියමෙන් බලන්න
@@ -1007,7 +1007,7 @@ export default function WeddingInvitation() {
                 viewport={{ once: true }}
                 className="mx-auto max-w-xl text-center"
               >
-                <span className="label-latin mb-2 block text-[0.85rem] md:text-[0.66rem] uppercase tracking-[0.34em] text-[#b98a2f]">
+                <span className="label-latin mb-2 block text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.34em] text-[#b98a2f]">
                   RSVP
                 </span>
                 <h2 className="font-bold text-[#8c6420] text-[2.1rem] md:text-[clamp(1.6rem,4vw,2.3rem)]">
@@ -1018,7 +1018,7 @@ export default function WeddingInvitation() {
                   <div className="w-2 h-2 rotate-45 bg-gradient-to-b from-[#d8b45f] to-[#8c6420]" />
                   <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#b98a2f]" />
                 </div>
-                <p className="mx-auto mb-9 mt-5 max-w-[44ch] text-balance text-[1.15rem] md:text-base leading-[1.85] font-semibold text-black">
+                <p className="mx-auto mb-9 mt-5 max-w-[44ch] text-balance text-[1.3rem] md:text-[1.2rem] leading-[1.85] font-bold text-black">
                   ඔබගේ පැමිණීම අපට මහත් සතුටකි. කරුණාකර කලින් දන්වන්න.
                 </p>
 
@@ -1041,7 +1041,7 @@ export default function WeddingInvitation() {
                   <div className="pointer-events-none absolute bottom-5 left-5 h-8 w-8 border-b border-l border-[#b98a2f]/50 rounded-bl-lg" aria-hidden="true" />
                   <div className="pointer-events-none absolute bottom-5 right-5 h-8 w-8 border-b border-r border-[#b98a2f]/50 rounded-br-lg" aria-hidden="true" />
                   <div className="relative mb-5 flex flex-col gap-1.5">
-                    <label htmlFor="rsvp-name" className="text-[1.25rem] md:text-[0.9rem] font-semibold text-[#8c6420]">
+                    <label htmlFor="rsvp-name" className="text-[1.35rem] md:text-[1.1rem] font-bold text-[#8c6420]">
                       සම්පූර්ණ නම
                     </label>
                     <input
@@ -1053,13 +1053,13 @@ export default function WeddingInvitation() {
                         setRsvpStatus("idle");
                         setRsvpForm((prev) => ({ ...prev, name: e.target.value }));
                       }}
-                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-black placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors"
+                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-[1.15rem] font-semibold text-black placeholder:font-normal placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors"
                       required
                     />
                   </div>
 
                   <div className="mb-5">
-                    <p className="mb-2.5 text-[1.25rem] md:text-[0.9rem] font-semibold text-[#8c6420]">සහභාගි වෙනවාද?</p>
+                    <p className="mb-2.5 text-[1.35rem] md:text-[1.1rem] font-bold text-[#8c6420]">සහභාගි වෙනවාද?</p>
                     <div className="flex gap-3">
                       {[
                         { value: true, label: "සතුටින් සහභාගි වෙමි" },
@@ -1076,9 +1076,9 @@ export default function WeddingInvitation() {
                               setRsvpStatus("idle");
                               setRsvpForm((prev) => ({ ...prev, attending: option.value }));
                             }}
-                            className={`flex-1 px-3 py-3.5 text-center rounded-[10px] border font-semibold transition-colors ${selected
+                            className={`flex-1 px-3 py-3.5 text-center rounded-[10px] border text-[1.15rem] md:text-[1.05rem] font-bold transition-colors ${selected
                               ? "bg-gradient-to-br from-[#b98a2f] to-[#8c6420] border-transparent text-[#fdf8ec] shadow-[0_10px_20px_-12px_rgba(120,86,30,0.7)]"
-                              : "bg-transparent border-[#b98a2f]/45 font-semibold text-black hover:bg-[#b98a2f]/10"
+                              : "bg-transparent border-[#b98a2f]/45 font-bold text-black hover:bg-[#b98a2f]/10"
                               }`}
                           >
                             {option.label}
@@ -1096,7 +1096,7 @@ export default function WeddingInvitation() {
                         exit={{ opacity: 0, height: 0 }}
                         className="mb-5 overflow-hidden"
                       >
-                        <p className="mb-2.5 text-[1.25rem] md:text-[0.9rem] font-semibold text-[#8c6420]">පැමිණෙන ගණන</p>
+                        <p className="mb-2.5 text-[1.35rem] md:text-[1.1rem] font-bold text-[#8c6420]">පැමිණෙන ගණන</p>
                         <div className="flex items-center justify-center gap-6">
                           <button
                             type="button"
@@ -1131,8 +1131,8 @@ export default function WeddingInvitation() {
                   </AnimatePresence>
 
                   <div className="relative mb-6 flex flex-col gap-1.5">
-                    <label htmlFor="rsvp-message" className="text-[1.25rem] md:text-[0.9rem] font-semibold text-[#8c6420]">
-                      සුබ පැතුම් <span className="font-medium text-black">(අවශ්‍ය නම්)</span>
+                    <label htmlFor="rsvp-message" className="text-[1.35rem] md:text-[1.1rem] font-bold text-[#8c6420]">
+                      සුබ පැතුම් <span className="font-bold text-black">(අවශ්‍ය නම්)</span>
                     </label>
                     <textarea
                       id="rsvp-message"
@@ -1143,13 +1143,13 @@ export default function WeddingInvitation() {
                         setRsvpStatus("idle");
                         setRsvpForm((prev) => ({ ...prev, message: e.target.value }));
                       }}
-                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-black placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors resize-none leading-relaxed"
+                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-[1.15rem] font-semibold text-black placeholder:font-normal placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors resize-none leading-relaxed"
                     />
                   </div>
 
                   {(rsvpStatus === "success" || rsvpStatus === "error") && (
                     <p
-                      className={`mb-4 text-[1.2rem] md:text-sm text-center font-semibold ${rsvpStatus === "success" ? "text-emerald-700" : "text-red-600"
+                      className={`mb-4 text-[1.25rem] md:text-[1rem] text-center font-bold ${rsvpStatus === "success" ? "text-emerald-700" : "text-red-600"
                         }`}
                     >
                       {rsvpStatus === "success"
@@ -1191,7 +1191,7 @@ export default function WeddingInvitation() {
                 transition={{ duration: 1 }}
                 className="relative mx-auto max-w-xl"
               >
-                <span className="label-latin mb-3 block text-[0.85rem] md:text-[0.66rem] uppercase tracking-[0.34em] text-[#d8b45f]/80">
+                <span className="label-latin mb-3 block text-[0.95rem] md:text-[0.8rem] font-semibold uppercase tracking-[0.34em] text-[#d8b45f]/80">
                   Thank You
                 </span>
                 <h2 className="font-bold text-[2.6rem] md:text-[clamp(2.2rem,6vw,3.4rem)] leading-tight bg-gradient-to-b from-[#f3dfa6] via-[#d8b45f] to-[#b98a2f] bg-clip-text text-transparent">
@@ -1203,7 +1203,7 @@ export default function WeddingInvitation() {
                   <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#d8b45f]" />
                 </div>
 
-                <p className="mx-auto mt-6 max-w-[42ch] text-balance text-[1.15rem] md:text-base leading-[1.9] font-semibold text-[#e9dcc0]/90">
+                <p className="mx-auto mt-6 max-w-[42ch] text-balance text-[1.3rem] md:text-[1.2rem] leading-[1.9] font-bold text-[#e9dcc0]/90">
                   සෙනෙහසින් ලියැවෙන අපගේ ජීවිත කතාවේ සුන්දරතම දිනය, ඔබගේ පැමිණීමෙන් තවත් අර්ථවත් වනු ඇතැයි අප විශ්වාස කරමු.
                 </p>
 
